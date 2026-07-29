@@ -1,0 +1,26 @@
+{
+  "-33.89_151.28": {
+    "city": "North Bondi",
+    "country": "Australia",
+    "country_code": "AU",
+    "place_str": "North Bondi, Australia"
+  },
+  "39.03_140.55": {
+    "city": "Yuzawa",
+    "country": "Japan",
+    "country_code": "JP",
+    "place_str": "Yuzawa, Japan"
+  },
+  "53.31_-2.36": {
+    "city": "Knutsford",
+    "country": "UK",
+    "country_code": "GB",
+    "place_str": "Knutsford, UK"
+  },
+  "51.46_-0.04": {
+    "city": "Catford",
+    "country": "UK",
+    "country_code": "GB",
+    "place_str": "Catford, UK"
+  }
+}

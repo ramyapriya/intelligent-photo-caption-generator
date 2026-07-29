@@ -1,0 +1,32 @@
+# Core ML and data packages
+fire
+numpy
+pandas
+scikit-learn
+scipy
+tabulate
+matplotlib
+seaborn
+jupyter
+notebook
+jupyterlab
+ipykernel
+ipywidgets
+nbconvert
+# Image processing
+pillow
+# Deep learning (optional, comment out if not needed)
+# tensorflow
+torch
+torchvision
+transformers
+# Utilities
+requests
+beautifulsoup4
+# Dev tools
+ipython
+pytest
+black
+isort
+flake8
+reverse-geocode
